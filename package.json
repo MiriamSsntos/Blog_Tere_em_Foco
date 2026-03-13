@@ -1,8 +1,17 @@
 {
+  "name": "blog-tere-em-foco",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && gh-pages -d dist"
+  },
   "dependencies": {
     "vite": "^7.3.1"
   },
-  "scripts": {
-    "dev": "vite --host"
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
   }
 }
